@@ -1,4 +1,5 @@
 date,session_count_cardio,total_minutes_cardio,cardio_total_km,cardio_avg_hr,activity_types,hr_zone_1_mins,hr_zone_2_mins,hr_zone_3_mins,hr_zone_4_mins,hr_zone_5_mins
+2026-12-09,2,65.0,4.16,98.1,Hike|Walk,18.0,2.5,0.6,,
 2026-12-06,1,16.3,0.58,134.0,Swim,3.1,3.8,7.0,2.4,
 2026-12-05,1,278.4,13.62,110.8,Hike,61.0,22.9,6.1,,
 2026-12-04,1,33.0,2.63,113.9,Walk,5.4,3.2,1.2,,
