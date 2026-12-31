@@ -1,4 +1,5 @@
 date,session_count_cardio,total_minutes_cardio,cardio_total_km,cardio_avg_hr,activity_types,hr_zone_1_mins,hr_zone_2_mins,hr_zone_3_mins,hr_zone_4_mins,hr_zone_5_mins
+2026-12-30,2,53.9,1.37,147.35,Swim|WeightTraining,5.3,7.2,10.6,8.7,15.6
 2026-12-29,1,55.5,9.36,150.2,Run,0.4,0.8,29.6,24.8,
 2026-12-28,1,39.3,19.94,148.1,Ride,0.8,3.3,22.3,7.9,5.0
 2026-12-27,3,136.5,25.47,139.29999999999998,Swim|VirtualRide|Walk,11.3,22.5,52.6,41.8,8.4
